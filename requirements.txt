@@ -1,0 +1,3 @@
+# Dependências de execução: nenhuma — o agente usa só a biblioteca padrão.
+# A única dependência é para os testes.
+pytest>=8.0

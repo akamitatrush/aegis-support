@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agente-suporte-rag"
+version = "0.1.0"
+description = "Agente de suporte com RAG: responde perguntas a partir de uma base de conhecimento, com citações e avaliação."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

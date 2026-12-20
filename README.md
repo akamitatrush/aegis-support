@@ -1,6 +1,6 @@
-# 🛡️ Aegis Support
+# 🪽 Enochiel Agent
 
-> Um agente de suporte em Python que responde perguntas a partir de uma base de conhecimento em Markdown — **sempre citando as fontes**. Sem chave de API, funciona de graça em modo local. Com uma chave, usa um LLM para redigir a resposta a partir dos mesmos trechos recuperados.
+> Um agente de suporte AI/SI em Python que responde perguntas a partir de uma base de conhecimento em Markdown — **sempre citando as fontes**, e dizendo que não encontrou em vez de inventar. Sem chave de API, funciona de graça em modo local. Com uma chave, usa um LLM para redigir a resposta a partir dos mesmos trechos recuperados. Ainda em construção e aprimoramento.
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=flat-square&logo=python)
 ![Dependências](https://img.shields.io/badge/depend%C3%AAncias-s%C3%B3%20stdlib-blueviolet?style=flat-square)
@@ -84,8 +84,8 @@ flowchart LR
 
 ```bash
 # 1. Clonar o repositório
-git clone https://github.com/akamitatrush/aegis-support.git
-cd aegis-support
+git clone https://github.com/akamitatrush/enochiel-agent.git
+cd enochiel-agent
 
 # 2. Criar e ativar o ambiente virtual
 python3 -m venv .venv
@@ -228,7 +228,7 @@ Os testes cobrem a recuperação (TF-IDF), a configuração e o cliente LLM loca
 ## 🗂️ Estrutura de pastas
 
 ```text
-aegis-support/
+enochiel-agent/
 ├── agente_suporte_rag/
 │   ├── __init__.py
 │   ├── agente.py        # orquestra recuperar → responder → citar
